@@ -39,4 +39,4 @@ Once an image has been processed, it is encoded to base64 format, this value is 
 
 The algorithm that process the images only compares the colour of every pixel. Therefore, some parts of an image that do not correspond to human skin might be filtered too.
 
-The algorithm works is colourful images, therefore, grey scale images that contain people will not be filtered.
+The algorithm works is colourful images, therefore, grey scale images that contain human skin will not be filtered.
