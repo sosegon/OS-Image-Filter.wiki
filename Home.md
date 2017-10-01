@@ -1,4 +1,4 @@
-# OS-Image-Filter
+# OS Image Filter
 
 ## Introduction
 
